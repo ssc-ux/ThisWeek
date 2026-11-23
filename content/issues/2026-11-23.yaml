@@ -1,0 +1,279 @@
+# Numéro rédigé à partir des abstracts PubMed, sans relecture humaine.
+numero: 29
+semaine: "17 au 23 novembre 2026"
+date: 2026-11-23
+edito: >-
+  Premier essai de phase 3 d'un inhibiteur de JAK dans le Takayasu :
+  l'upadacitinib manque son critère principal, mais retarde nettement les
+  rechutes en chiffres bruts. Deux études françaises suivent : une stratégie
+  échographique simple qui écarte la récidive de thrombose veineuse profonde
+  sans examen antérieur de comparaison, et la cohorte GR2 qui rassure sur les
+  anti-IL-1 pendant la grossesse. Une méta-analyse sur données individuelles
+  rappelle que l'aspergillose invasive tue encore un patient sur deux en un
+  an. Enfin, une synthèse des thérapies cellulaires CAR dans les maladies
+  auto-immunes fait le point sur l'efficacité et la tolérance dans le lupus.
+
+items:
+  - type: essai
+    titre: "Takayasu : l'upadacitinib manque son critère principal en phase 3, mais le délai médian de rechute est plus de cinq fois plus long (essai SELECT-TAK)"
+    source: "The Lancet Rheumatology · essai de phase 3 randomisé en double aveugle"
+    impact_factor: 42
+    url: "https://pubmed.ncbi.nlm.nih.gov/43044624/"
+    base_texte: abstract_seul
+    points_a_verifier:
+      - "essai mené en Asie, en Amérique latine et en Turquie, aucun centre européen de l'Ouest"
+      - "upadacitinib hors AMM dans le Takayasu"
+      - "essai financé par le laboratoire qui commercialise la molécule"
+    resume: >-
+      Essai de phase 3 randomisé en double aveugle contre placebo (SELECT-TAK,
+      NCT04161898), dans 31 centres de six pays (Japon, Chine, Corée du Sud,
+      Argentine, Brésil, Turquie), chez 59 patients atteints de maladie de
+      Takayasu ayant déjà échoué au moins une décroissance des corticoïdes,
+      rechuteurs récents et en rémission sous corticoïdes stables au moment de
+      l'inclusion. Upadacitinib 15 mg ou placebo une fois par jour, avec
+      décroissance des corticoïdes de 10 % par semaine dès la semaine 4. Âge moyen
+      38 ans, 90 % de femmes, 61 % de patients japonais. Critère principal — délai
+      jusqu'à la première rechute — **non atteint** au seuil de significativité
+      prévu (HR 0,52 ; IC95 0,24-1,12 ; log-rank p = 0,045). Délai médian de rechute
+      de **107,9 semaines sous upadacitinib contre 20,1 semaines sous placebo** ;
+      rechutes chez 37 % contre 62 % des patients. Neuf événements indésirables
+      graves sous upadacitinib contre quatre sous placebo ; aucun décès.
+    message_cle: >-
+      Dans le Takayasu en rechute, l'upadacitinib ne démontre pas formellement son
+      efficacité, mais les patients rechutent moins (37 % contre 62 %) et beaucoup
+      plus tard — un signal cohérent avec les données observationnelles, freiné
+      par un effectif trop petit.
+    contexte:
+      - >-
+        Les inhibiteurs de JAK sont déjà utilisés hors AMM dans les Takayasu
+        réfractaires (une méta-analyse observationnelle présentée dans le numéro
+        28 rapportait 64 % de rémission). Cet essai, le premier à ce niveau de
+        preuve, illustre la difficulté des essais dans les maladies rares : un
+        bénéfice probable que 59 patients ne suffisent pas à démontrer.
+      - >-
+        En pratique, la décision reste individuelle chez les patients réfractaires
+        aux corticoïdes, au méthotrexate et aux anti-TNF ou au tocilizumab. Le
+        surcroît d'événements indésirables graves sous upadacitinib, sur de petits
+        nombres, demande à être précisé.
+
+  - type: autre
+    titre: "Suspicion de récidive de thrombose veineuse profonde : une échographie standardisée suffit, sans examen antérieur de comparaison"
+    source: "Journal of Thrombosis and Haemostasis · étude prospective de prise en charge diagnostique (27 centres français)"
+    impact_factor: 10
+    url: "https://pubmed.ncbi.nlm.nih.gov/43057585/"
+    base_texte: abstract_seul
+    points_a_verifier:
+      - "critères échographiques détaillés dans le texte intégral, non accessible"
+    resume: >-
+      Étude prospective multicentrique de prise en charge diagnostique chez
+      466 patients ambulatoires consécutifs suspects de récidive homolatérale de
+      thrombose veineuse profonde du membre inférieur, dans 27 centres français.
+      L'écho-doppler classait les veines selon de nouveaux critères standardisés :
+      thrombose aiguë occlusive ou sub-occlusive (veine incompressible, sans flux
+      ou flux contournant le thrombus, sans reflux), séquelles post-thrombotiques
+      (obstruction et compressibilité partielles, reflux) ou normal. En cas
+      d'échographie non concluante, dosage des D-dimères et, s'ils étaient
+      positifs, nouvelle échographie à J7. Pas d'anticoagulation si la stratégie
+      était négative. Échographie négative chez 60,1 % des patients, positive chez
+      37,8 %, non concluante chez 2,1 %. Critère principal — MTEV symptomatique à
+      3 mois chez les patients non traités : **3 patients (1,1 % ; IC95 0,0-2,2)**.
+    message_cle: >-
+      Devant une suspicion de récidive de thrombose sur le même membre, l'absence
+      d'occlusion ou de sub-occlusion veineuse à l'échographie permet de ne pas
+      anticoaguler, avec 1,1 % d'événements à 3 mois, même sans échographie
+      antérieure pour comparer.
+    contexte:
+      - >-
+        La récidive homolatérale est un casse-tête fréquent : les séquelles de la
+        thrombose précédente ressemblent à un thrombus récent, et l'échographie de
+        fin de traitement, censée servir de référence, est souvent indisponible.
+        Les stratégies existantes reposaient sur cette comparaison.
+      - >-
+        Cette stratégie française, simple et sûre, pourrait éviter des
+        anticoagulations prolongées à tort, avec leur risque hémorragique. Elle
+        suppose une échographie experte appliquant rigoureusement les critères.
+
+  - type: autre
+    titre: "Anti-IL-1 et grossesse : pas de signal inquiétant dans 34 grossesses de la cohorte française GR2"
+    source: "RMD Open · cohorte prospective française multicentrique (GR2)"
+    impact_factor: 5
+    url: "https://pubmed.ncbi.nlm.nih.gov/43039653/"
+    base_texte: abstract_seul
+    points_a_verifier:
+      - "peu de grossesses exposées au canakinumab (5) : données surtout valables pour l'anakinra"
+    resume: >-
+      Cohorte prospective GR2 (Groupe de recherche sur la grossesse et les maladies
+      rares, 76 centres français) : 34 grossesses (dont trois gémellaires) chez
+      31 femmes exposées à l'anakinra (30) et/ou au canakinumab (5) lors de la
+      conception ou de la grossesse, pour une maladie de Still (15), une fièvre
+      méditerranéenne familiale (15), une cryopyrinopathie (3) ou une autre maladie
+      auto-inflammatoire. Comparaison à des grossesses non exposées de femmes
+      atteintes des mêmes maladies et aux données nationales. Événements maternels :
+      infections (6), cholestase gravidique (3), diabète gestationnel (2),
+      hypertension gravidique (1), retard de croissance intra-utérin (1). Terme
+      médian 39 semaines, cinq prématurités entre 32 et 37 semaines. Une
+      laryngomalacie sans chirurgie. Développement normal des enfants suivis
+      (33 enfants à 6 mois, 30 sur une médiane de 14,5 mois). **Pas de différence**
+      d'issues maternelles et obstétricales entre femmes exposées et non exposées.
+    message_cle: >-
+      Chez les femmes atteintes de maladie auto-inflammatoire, l'anakinra pendant
+      la grossesse ne s'accompagne pas de complications maternelles, obstétricales
+      ou néonatales supplémentaires : un argument pour ne pas l'interrompre quand
+      la maladie le nécessite.
+    contexte:
+      - >-
+        La maladie de Still et la fièvre méditerranéenne familiale touchent
+        souvent des femmes jeunes, et l'arrêt d'un traitement efficace expose à des
+        poussées, elles-mêmes délétères pour la grossesse. Les données de sécurité
+        des anti-IL-1 restaient très limitées.
+      - >-
+        Effectif modeste, mais suivi prospectif et comparaison appariée : cette
+        étude conforte la poursuite de l'anakinra pendant la grossesse lorsque la
+        maladie l'exige, en lien avec les centres de référence. Les données sur le
+        canakinumab restent trop rares pour conclure.
+
+  - type: meta
+    titre: "Aspergillose invasive : 27 % de décès à un mois et plus de 50 % à un an, malgré les progrès"
+    source: "The Lancet Infectious Diseases · revue systématique et méta-analyse sur données individuelles"
+    impact_factor: 36
+    url: "https://pubmed.ncbi.nlm.nih.gov/43057280/"
+    base_texte: abstract_seul
+    points_a_verifier:
+      - "hétérogénéité très élevée entre études (I² > 89 %)"
+      - "mortalité selon le traitement antifongique non détaillée dans le résumé"
+    resume: >-
+      Revue systématique (études publiées entre 2015 et 2024) et méta-analyse sur
+      données individuelles de 3 880 patients issus de 46 études, sur 209 études
+      éligibles (15 357 patients). Patients surtout d'âge moyen, à atteinte
+      pulmonaire, avec un diagnostic le plus souvent probable. Mortalité toutes
+      causes estimée à **26,7 % à 4 semaines**, 32,0 % à 6 semaines, 41,7 % à
+      12 semaines, 48,5 % à 24 semaines, **53,8 % à un an** et 57,2 % à deux ans.
+      Mortalité en réanimation 57,1 % et hospitalière 46,7 %. Mortalité à
+      4 semaines la plus élevée chez les patients admis en réanimation (42,9 %) et
+      dans les formes cérébrales (40,4 %), contre 27,2 % pour les formes
+      pulmonaires et 21,1 % pour les formes sinusiennes. Hétérogénéité très élevée.
+    message_cle: >-
+      L'aspergillose invasive tue encore plus d'un patient sur quatre en un mois
+      et plus d'un sur deux en un an, avec un pronostic particulièrement sombre en
+      réanimation et en cas d'atteinte cérébrale.
+    contexte:
+      - >-
+        L'interniste prend en charge de nombreux patients exposés : corticothérapie
+        prolongée, immunosuppresseurs, biothérapies, et désormais des facteurs de
+        risque plus récemment reconnus comme la réanimation ou la COVID-19 grave.
+        Ces chiffres rappellent l'enjeu d'un diagnostic précoce.
+      - >-
+        Devant un infiltrat pulmonaire chez un patient immunodéprimé, le scanner
+        thoracique, la recherche d'antigène galactomannane et l'avis infectiologique
+        précoces restent essentiels.
+
+  - type: meta
+    titre: "Thérapies CAR anti-lymphocytes B dans les maladies auto-immunes : 93 % de lupus peu actifs, peu de toxicités graves"
+    source: "RMD Open · revue systématique et méta-analyse"
+    impact_factor: 5
+    url: "https://pubmed.ncbi.nlm.nih.gov/43057863/"
+    base_texte: abstract_seul
+    points_a_verifier:
+      - "suivi médian de 9 mois seulement : durabilité inconnue"
+      - "effectifs très faibles hors lupus"
+    resume: >-
+      Revue systématique de 48 études sur les thérapies cellulaires CAR (CAR-T et
+      CAR-NK) dirigées contre les lymphocytes B dans les maladies auto-immunes, avec
+      données individuelles pour 197 patients : lupus (147), sclérodermie (20),
+      myopathies inflammatoires (13), polyarthrite rhumatoïde (11), vascularites à
+      ANCA (4), SAPL et maladie liée aux IgG4 (1 chacun). Âge médian 34 ans,
+      79,2 % de femmes, suivi médian 9 mois. Dans les essais prospectifs du lupus
+      (13 études, 124 patients) : syndrome de relargage cytokinique de tout grade
+      chez 67 %, mais de grade ≥ 2 chez **3 %** ; neurotoxicité (ICANS) chez 1 %.
+      **SLEDAI-2K ≤ 4 chez 93 %** et SLEDAI-2K à 0 chez 57 % des patients. Dans les
+      autres maladies, les rapports décrivent une amélioration marquée, sur des
+      données limitées. Les infections méritent une attention particulière dans la
+      sclérodermie.
+    message_cle: >-
+      Dans le lupus réfractaire, les thérapies CAR anti-B obtiennent un contrôle
+      profond de la maladie chez la grande majorité des patients, avec des
+      toxicités graves rares — des résultats prometteurs, mais à court terme et
+      sur de petits effectifs.
+    contexte:
+      - >-
+        Les CAR-T anti-CD19 ont suscité un grand intérêt depuis les premières
+        rémissions sans traitement dans le lupus réfractaire. Cette synthèse
+        rassemble les données disponibles, essentiellement issues de petites séries
+        et d'essais précoces.
+      - >-
+        En France, ces traitements restent réservés aux essais cliniques et aux
+        centres experts. Les données à long terme (rechutes, infections tardives,
+        cancers secondaires) manquent encore.
+
+aussi_parus:
+  - titre: "PPR : le tocilizumab initial associé à moins de rechutes plus d'un an après son arrêt (suivi de PMR-SPARE)"
+    source: "RMD Open · suivi à long terme d'un essai randomisé"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43051640/"
+    resume: >-
+      Chez les 36 patients de l'essai PMR-SPARE, ceux initialement traités par
+      tocilizumab restent plus souvent sans rechute après l'essai (68 % contre
+      41 %), avec un risque de première rechute plus faible (HR 0,30 ; IC95
+      0,10-0,88). Analyse exploratoire sur très petit effectif.
+
+  - titre: "Artérite à cellules géantes : la forme ischémique d'emblée associée à une mortalité à 2 ans de 44 %"
+    source: "RMD Open · analyse en clusters d'un registre national portugais"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43051639/"
+    resume: >-
+      Chez 211 patients, quatre profils : ischémique (AVC ou AIT au diagnostic),
+      gros vaisseaux, typique et ophtalmologique. Corticoïdes et rechutes
+      comparables, mais mortalité à 2 ans de 44,4 % dans la forme ischémique contre
+      7,1 % dans la forme des gros vaisseaux, après ajustement sur l'âge et le sexe.
+
+  - titre: "Maladie des agglutinines froides : le sutimlimab contrôle l'hémolyse, qui récidive à l'arrêt"
+    source: "European Journal of Haematology · revue systématique et méta-analyse bayésienne"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43036899/"
+    resume: >-
+      Huit cohortes (239 patients) : hausse moyenne de l'hémoglobine de 2,53 g/dL,
+      réponse hémoglobinique chez 68,1 %, absence de transfusion chez 81,1 %.
+      L'hémolyse récidive à l'arrêt dans toutes les cohortes, même après 2 à 4 ans
+      de traitement. Niveau de preuve faible.
+
+  - titre: "Lupus : le sur-risque d'infarctus passe par l'athérosclérose coronaire obstructive"
+    source: "Rheumatology (Oxford) · cohorte nationale suédoise appariée"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43058980/"
+    resume: >-
+      Chez 3 894 patients lupiques comparés à 38 168 témoins, risque d'infarctus
+      multiplié par 2,4 (IC95 2,0-2,9), porté par l'infarctus avec coronaropathie
+      obstructive (HR 2,4) et non par l'infarctus à coronaires saines (HR 0,9).
+      Argument pour une prévention cardiovasculaire classique active dans le lupus.
+
+  - titre: "Néphrite lupique : une protéinurie ≤ 0,5 g/g à 12 mois, cible de bon pronostic"
+    source: "Rheumatology (Oxford) · cohorte Lupus-Cruces-Bordeaux"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43058989/"
+    resume: >-
+      Chez 147 patients, aucun patient avec une protéinurie ≤ 0,5 g/g à 12 mois n'a
+      évolué vers l'insuffisance rénale terminale ; le seuil de 0,7 g/g inclut des
+      patients de moins bon pronostic. La réponse complète précoce à 6 mois est
+      associée à moins d'insuffisance rénale chronique (8 % contre 31,5 %).
+
+  - titre: "Fièvre méditerranéenne familiale : le canakinumab réduit la protéinurie liée à l'amylose AA"
+    source: "Rheumatology (Oxford) · registre international AIDA"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43062175/"
+    resume: >-
+      Chez 158 patients sous canakinumab (591 patients-années), la protéinurie
+      moyenne passe de 2,9 à 1,1 g/24 h en fin de suivi, avec un seul nouveau cas
+      d'amylose et un seul nouveau cas d'insuffisance rénale. Registre sans groupe
+      contrôle.
+
+  - titre: "Syndrome de Sjögren : une forte activité systémique initiale multiplie par quatre la mortalité"
+    source: "Rheumatology (Oxford) · cohorte rétrospective sud-australienne"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43046607/"
+    resume: >-
+      Chez 241 patients suivis jusqu'à 30 ans, mortalité globale non augmentée
+      par rapport à la population (SMR 1,18 ; IC95 0,90-1,54), mais multipliée par
+      3,9 en cas d'ESSDAI initial élevé (> 13), avec un rôle des atteintes rénales,
+      pulmonaires et biologiques et du facteur rhumatoïde.
+
+  - titre: "Vascularites à ANCA : des essais de bonne qualité, mais petits et fragiles"
+    source: "American Journal of Kidney Diseases · revue systématique"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43064054/"
+    resume: >-
+      Sur 56 essais randomisés, 61 % sont de bonne qualité, mais 57 % de ceux qui
+      calculaient leur effectif n'ont pas recruté assez de patients. Il suffirait en
+      médiane que 5 patients changent de statut pour inverser la conclusion, souvent
+      moins que le nombre de perdus de vue.
