@@ -1,0 +1,255 @@
+# Numéro rédigé à partir des abstracts PubMed, sans relecture humaine.
+numero: 30
+semaine: "24 au 30 novembre 2026"
+date: 2026-11-30
+edito: >-
+  Numéro consacré pour moitié à l'amylose. L'essai CARDIO-TTRansform paraît
+  dans le NEJM : l'éplontersen ne réduit pas significativement les événements
+  cardiovasculaires dans l'amylose cardiaque à transthyrétine, mais une
+  méta-analyse du JAMA, réunissant cet essai et HELIOS-B, conclut à un bénéfice
+  de la classe… surtout sans tafamidis associé. Le JAMA publie aussi un
+  traceur TEP capable de détecter toutes les amyloses cardiaques, et Blood
+  Advances rappelle qu'une biopsie de graisse sous-cutanée négative n'exclut
+  pas une amylose AL. Hors amylose : arrêter les corticoïdes dans le lupus en
+  rémission ne paraît pas augmenter les poussées, et les AOD semblent au moins
+  aussi sûrs que les HBPM en cas de métastases cérébrales.
+
+items:
+  - type: essai
+    titre: "Amylose cardiaque à transthyrétine : l'éplontersen ne réduit pas significativement les événements (CARDIO-TTRansform), mais la classe des « silenceurs » reste gagnante en méta-analyse"
+    source: "The New England Journal of Medicine · essai de phase 3 randomisé en double aveugle"
+    impact_factor: 96
+    url: "https://pubmed.ncbi.nlm.nih.gov/42663301/"
+    base_texte: abstract_seul
+    points_a_verifier:
+      - "essai financé par les laboratoires qui développent la molécule"
+      - "éplontersen non autorisé dans la cardiomyopathie amyloïde en France"
+    resume: >-
+      Essai de phase 3 international randomisé en double aveugle
+      (CARDIO-TTRansform, NCT04136171) chez 1 432 patients atteints de
+      cardiomyopathie amyloïde à transthyrétine (âge moyen 76,4 ans, 90,6 %
+      d'hommes), répartis entre éplontersen 45 mg sous-cutané toutes les
+      4 semaines (oligonucléotide antisens qui réduit la production hépatique de
+      transthyrétine) et placebo pendant 140 semaines, en plus du traitement
+      standard. Critère principal — décès cardiovasculaires et événements
+      cardiovasculaires récurrents — **non atteint** : 381 événements chez 210
+      patients (29,4 %) sous éplontersen contre 392 chez 231 patients (32,2 %)
+      sous placebo (rapport de taux 0,89 ; IC95 0,73-1,09 ; p = 0,28). Décès
+      cardiovasculaires : 74 contre 70. Critère incluant les décès toutes causes :
+      rapport de taux 0,86 (IC95 0,71-1,04). Événements indésirables graves
+      comparables (57,8 % contre 59,4 %). La même semaine, une **méta-analyse du
+      JAMA** réunissant HELIOS-B (vutrisiran) et CARDIO-TTRansform (2 086 patients)
+      conclut à une réduction de 19 % du critère décès et événements
+      cardiovasculaires (RR 0,81 ; IC95 0,69-0,94) et de 26 % de la mortalité
+      (HR 0,74 ; IC95 0,61-0,91) sous « silenceurs » de la transthyrétine, avec un
+      bénéfice net chez les patients sans stabilisateur associé (RR 0,69) et
+      **aucun bénéfice supplémentaire démontré chez ceux déjà sous stabilisateur**
+      (RR 0,97 ; IC95 0,77-1,23).
+    message_cle: >-
+      L'éplontersen seul ne fait pas la preuve de son efficacité dans l'amylose
+      cardiaque à transthyrétine ; mis en commun avec le vutrisiran, les
+      silenceurs réduisent la mortalité, mais pas de façon démontrée chez les
+      patients déjà traités par tafamidis.
+    contexte:
+      - >-
+        Deux stratégies coexistent : stabiliser la transthyrétine (tafamidis,
+        acoramidis) ou en bloquer la production (vutrisiran, éplontersen). La
+        question pratique est celle de l'association chez un patient déjà sous
+        stabilisateur ; les deux grands essais et leur méta-analyse ne montrent pas
+        de bénéfice supplémentaire net dans cette situation.
+      - >-
+        L'analyse échographique de CARDIO-TTRansform, présentée dans le numéro 28,
+        allait dans le même sens : un effet surtout sans stabilisateur associé.
+        Les auteurs de la méta-analyse évoquent aussi des différences de profil de
+        patients ou un plafond d'efficacité ; la question reste ouverte.
+
+  - type: autre
+    titre: "Amylose cardiaque : un traceur TEP détecte toutes les amyloses avec 94 % de sensibilité (étude REVEAL)"
+    source: "JAMA · étude diagnostique prospective multicentrique (18 centres américains)"
+    impact_factor: 63
+    url: "https://pubmed.ncbi.nlm.nih.gov/42669054/"
+    base_texte: abstract_seul
+    points_a_verifier:
+      - "traceur non disponible en France"
+      - "répartition AL/ATTR des patients et performances par type d'amylose non détaillées dans le résumé"
+    resume: >-
+      Étude diagnostique prospective (REVEAL, NCT06788535) dans 18 centres
+      américains, chez 170 adultes suspects d'amylose cardiaque sans diagnostic
+      préalable (âge médian 72 ans, 75,3 % d'hommes, NT-proBNP médian 471 pg/mL).
+      TEP-scanner 3 à 5 heures après injection d'évuzamitide marqué à l'iode 124,
+      un traceur qui se fixe sur les dépôts amyloïdes quel qu'en soit le type,
+      lu à l'aveugle par trois médecins et comparé au diagnostic posé par trois
+      experts selon la démarche habituelle. **Sensibilité 94 %** (IC95 85-98 %),
+      **spécificité 86 %** (IC95 77-92 %), valeur prédictive positive 85 % et
+      valeur prédictive négative 94 %. Tolérance jugée acceptable.
+    message_cle: >-
+      Contrairement à la scintigraphie osseuse, qui ne repère que l'amylose à
+      transthyrétine, ce traceur TEP visualise toutes les amyloses cardiaques,
+      dont l'AL, avec une bonne sensibilité : un outil prometteur, pas encore
+      disponible.
+    contexte:
+      - >-
+        Le diagnostic de l'amylose cardiaque repose aujourd'hui sur la
+        scintigraphie osseuse, très performante pour l'amylose à transthyrétine,
+        associée à la recherche systématique d'une gammapathie monoclonale pour ne
+        pas manquer une amylose AL. Un traceur commun à tous les types simplifierait
+        le dépistage et pourrait aussi montrer l'atteinte d'autres organes.
+      - >-
+        Une spécificité de 86 % implique des faux positifs : le TEP ne remplacera
+        pas le typage de l'amylose, indispensable avant tout traitement.
+
+  - type: meta
+    titre: "Amylose AL : la biopsie de graisse sous-cutanée manque un cas sur quatre, la biopsie médullaire près d'un sur deux"
+    source: "Blood Advances · revue systématique et méta-analyse de précision diagnostique"
+    impact_factor: 8
+    url: "https://pubmed.ncbi.nlm.nih.gov/42696041/"
+    base_texte: abstract_seul
+    points_a_verifier:
+      - "spécificité non évaluable : toutes les études portaient sur des patients déjà diagnostiqués"
+    resume: >-
+      Revue systématique de 31 études, avec la biopsie d'organe comme référence.
+      Sensibilité de la **biopsie de graisse sous-cutanée abdominale : 0,77**
+      (IC95 0,72-0,81 ; 25 études, 4 649 patients), identique entre aspiration à
+      l'aiguille (0,80) et biopsie chirurgicale ou au punch (0,77). Sensibilité de
+      la **biopsie ostéomédullaire : 0,55** (IC95 0,46-0,63 ; 20 études,
+      2 771 patients). Les deux examens associés atteignent 0,89 dans une seule
+      étude de 612 patients. Spécificité non rapportée, car toutes les études
+      incluaient des patients atteints. Niveau de preuve modéré pour la graisse,
+      faible pour la moelle.
+    message_cle: >-
+      Une biopsie de graisse négative n'exclut pas une amylose AL (sensibilité
+      77 %) ; associée à la biopsie médullaire, elle en détecte près de neuf sur
+      dix, et la biopsie de l'organe atteint reste la référence si le doute
+      persiste.
+    contexte:
+      - >-
+        La biopsie de graisse est l'examen de première intention devant une
+        suspicion d'amylose, car simple et sans risque. Ces chiffres rappellent
+        qu'un résultat négatif ne suffit pas à écarter le diagnostic quand la
+        présentation est évocatrice.
+      - >-
+        La biopsie médullaire, souvent réalisée pour évaluer le clone plasmocytaire,
+        apporte un gain diagnostique supplémentaire. La qualité de la lecture
+        (rouge Congo en lumière polarisée, typage) conditionne aussi la
+        sensibilité.
+
+  - type: autre
+    titre: "Lupus en rémission : arrêter les corticoïdes ne paraît pas augmenter le risque de poussée"
+    source: "Rheumatology (Oxford) · cohorte appariée sur score de propension"
+    impact_factor: 5
+    url: "https://pubmed.ncbi.nlm.nih.gov/43081945/"
+    base_texte: abstract_seul
+    points_a_verifier:
+      - "pays et centre de la cohorte non précisés dans le résumé"
+    resume: >-
+      Cohorte de 541 patients lupiques, dont 480 en rémission (SLEDAI clinique à 0,
+      prednisone ≤ 5 mg/j, traitement de fond stable). Parmi eux, **358 (74,6 %) ont
+      arrêté les corticoïdes**. 86 poussées : 2,07 pour 100 patients-années après
+      arrêt contre 3,44 sous prednisone ≤ 5 mg/j. Pas de différence de survie sans
+      poussée (HR 0,73 ; IC95 0,45-1,17), y compris après ajustement (HR 0,67 ;
+      IC95 0,40-1,13) et dans la cohorte appariée sur score de propension
+      (314 patients sevrés et 114 non sevrés ; HR 0,77 ; IC95 0,39-1,52). Chez les
+      patients sevrés, les antécédents d'atteinte cutanée (HR 2,00), articulaire
+      ou musculaire (HR 2,83), de leucopénie (HR 1,85) et de vascularite (HR 3,52)
+      sont associés aux poussées. Les poussées après sevrage ne sont pas associées à
+      une accumulation de dommages.
+    message_cle: >-
+      Dans le lupus en rémission, le sevrage complet en corticoïdes n'est pas
+      associé à plus de poussées que le maintien d'une faible dose ; prudence
+      toutefois chez les patients aux antécédents cutanés, articulaires,
+      hématologiques ou vasculitiques.
+    contexte:
+      - >-
+        Les recommandations EULAR visent l'arrêt des corticoïdes quand c'est
+        possible, mais beaucoup de patients restent sous faible dose « par
+        sécurité », au prix d'une toxicité cumulée. Ces données appuient une
+        tentative de sevrage chez les patients en rémission stable.
+      - >-
+        À rapprocher de la méta-analyse sur l'hydroxychloroquine signalée dans les
+        « aussi parus » : c'est l'hydroxychloroquine qu'il faut maintenir, les
+        corticoïdes qu'il faut chercher à arrêter.
+
+  - type: autre
+    titre: "MTEV et métastases cérébrales : les AOD associés à moins d'hémorragies intracrâniennes que les HBPM"
+    source: "Journal of Thrombosis and Haemostasis · cohorte rétrospective appariée (base TriNetX)"
+    impact_factor: 10
+    url: "https://pubmed.ncbi.nlm.nih.gov/43072690/"
+    base_texte: abstract_seul
+    points_a_verifier:
+      - "événements identifiés par codes diagnostiques ; biais de sélection possible entre AOD et HBPM"
+    resume: >-
+      Cohorte rétrospective (2014-2024, base internationale de dossiers
+      électroniques TriNetX) d'adultes atteints de tumeur solide avec métastases
+      cérébrales et MTEV dans les six mois suivant le diagnostic des métastases,
+      débutant un AOD ou une HBPM à dose curative ; appariement 1:1 sur score de
+      propension (4 252 patients par groupe). Critère principal — hémorragie
+      intracrânienne à 12 mois — **9,0 % sous AOD contre 10,5 % sous HBPM** (HR
+      0,84 ; IC95 0,72-0,98 ; p = 0,03). Saignements ayant motivé une prise en
+      charge : 19,5 % contre 21,9 % (HR 0,86) ; mortalité : 48,3 % contre 54,5 %
+      (HR 0,81), ces critères secondaires étant descriptifs. Résultats concordants
+      dans les cinq sous-groupes de cancer.
+    message_cle: >-
+      En cas de MTEV chez un patient porteur de métastases cérébrales, les AOD ne
+      sont pas associés à plus d'hémorragies intracrâniennes que les HBPM, et
+      même à un peu moins — un argument observationnel pour ne pas les exclure
+      d'emblée.
+    contexte:
+      - >-
+        Les métastases cérébrales font souvent hésiter à anticoaguler, et les
+        données comparant AOD et HBPM dans cette situation sont rares, les grands
+        essais du cancer les ayant peu incluses. Cette large cohorte est
+        rassurante.
+      - >-
+        La différence de mortalité, importante, suggère que les patients mis sous
+        AOD étaient en meilleur état général : l'avantage apparent des AOD doit
+        être lu avec prudence en attendant des données prospectives.
+
+aussi_parus:
+  - titre: "Lupus : réduire ou arrêter l'hydroxychloroquine augmente les poussées (méta-analyse)"
+    source: "Lupus · revue systématique et méta-analyse"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43077639/"
+    resume: >-
+      Onze études (3 essais randomisés, 8 observationnelles ; 3 716 patients) :
+      réduction, décroissance ou arrêt de l'hydroxychloroquine associés à plus de
+      poussées (HR 1,69 ; IC95 1,33-2,15), surtout modérées à sévères (HR 2,47,
+      niveau de preuve modéré). Risque croissant à chaque baisse de 1 mg/kg/j
+      (RR 1,23), sans seuil identifiable. Complète la cohorte présentée dans le
+      numéro 27.
+
+  - titre: "Syndrome de Sjögren : les anti-Ro52 associés à une maladie plus active, les anti-Ro60 isolés à un profil plus bénin"
+    source: "Journal of Autoimmunity · cohorte prospective française ASSESS"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43072042/"
+    resume: >-
+      Chez 365 patients suivis 5 ans, les patients anti-Ro52 positifs (isolés ou
+      avec anti-Ro60) ont une activité systémique (ESSDAI) plus élevée et plus de
+      marqueurs d'activité ; les anti-Ro60 isolés ressemblent aux patients
+      séronégatifs. Lymphomes : 20,8 % chez les anti-Ro52 isolés, 9,0 % chez les
+      doubles positifs, aucun chez les anti-Ro60 isolés, sur de petits effectifs.
+
+  - titre: "Maladie liée aux IgG4 : le facteur VIII, marqueur simple d'activité et de risque cardiovasculaire"
+    source: "Annals of the Rheumatic Diseases · cohorte avec deux cohortes de validation"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43103854/"
+    resume: >-
+      Chez 60 patients, le facteur VIII est élevé dans 71,7 % des cas, corrélé à
+      l'activité et à l'étendue de la maladie, plus élevé dans les formes
+      fibrosantes, et associé à moins de rémissions complètes, plus de poussées et
+      plus d'événements cardiovasculaires (28,3 % des patients). Résultats
+      confirmés dans deux petites cohortes indépendantes.
+
+  - titre: "Vascularites à ANCA : les échanges plasmatiques divisés par deux aux États-Unis après PEXIVAS"
+    source: "Kidney360 · analyse répétée d'une base nationale d'hospitalisations"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43071488/"
+    resume: >-
+      Sur 20 866 hospitalisations, le recours aux échanges plasmatiques passe de
+      4 % (2016-2019) à 2 % (2022-2023), y compris chez les patients dialysés
+      (35 % à 14 %) et en cas d'hémorragie alvéolaire codée (32 % à 23 %),
+      parallèlement aux résultats de PEXIVAS et aux recommandations.
+
+  - titre: "Sclérodermie et diabète : 3,3 % des patients traités, avec un profil clinique distinct"
+    source: "RMD Open · étude multicentrique européenne"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43078531/"
+    resume: >-
+      Sur 3 260 patients sclérodermiques de 9 centres européens, 109 (3,3 %)
+      reçoivent un traitement antidiabétique. Maladie plus ancienne, IMC plus
+      élevé et atteinte articulaire plus fréquente, sans différence de charge
+      cardiovasculaire par rapport aux témoins appariés.
