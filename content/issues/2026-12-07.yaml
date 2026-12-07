@@ -1,0 +1,277 @@
+# Numéro rédigé à partir des abstracts PubMed, sans relecture humaine.
+numero: 31
+semaine: "1er au 7 décembre 2026"
+date: 2026-12-07
+edito: >-
+  Semaine sans grand essai, mais riche en réponses pratiques. Quel
+  anticoagulant oral prescrire à une femme qui allaite ? Une revue
+  systématique de l'ISTH et un petit essai pharmacocinétique désignent le
+  rivaroxaban, et déconseillent l'apixaban. Chez l'immunodéprimé, sept jours
+  d'antibiotiques semblent suffire pour une bactériémie, comme dans la
+  population générale. Dans l'amylose AL en rechute, le bélantamab mafodotin
+  donne une réponse hématologique chez un patient sur deux, au prix d'une
+  toxicité oculaire quasi constante. Complètent le numéro la place de l'IL-18
+  pour le diagnostic de la maladie de Still de l'adulte, et une étude qui
+  plaide pour des corticoïdes moins forts et un méthotrexate plus précoce dans
+  le Takayasu.
+
+items:
+  - type: meta
+    titre: "Anticoagulants oraux et allaitement : le rivaroxaban compatible, l'apixaban à éviter"
+    source: "Journal of Thrombosis and Haemostasis · revue systématique du comité scientifique de l'ISTH"
+    impact_factor: 10
+    url: "https://pubmed.ncbi.nlm.nih.gov/43119082/"
+    base_texte: abstract_seul
+    points_a_verifier:
+      - "39 femmes au total dans la revue : données pharmacocinétiques, pas de suivi clinique systématique des nourrissons"
+      - "AOD déconseillés ou contre-indiqués pendant l'allaitement selon leurs résumés des caractéristiques du produit : statut exact par molécule à vérifier"
+    resume: >-
+      Revue systématique réalisée sous l'égide du sous-comité scientifique de
+      l'ISTH consacré à la santé des femmes, réunissant 10 études et 39 femmes
+      allaitantes. **Rivaroxaban** : profil le plus favorable, avec un passage
+      faible dans le lait de 10 à 30 mg/j (dose relative reçue par le nourrisson
+      0,82-3,39 %) et des concentrations indétectables chez deux nourrissons
+      testés. **Dabigatran** : probablement acceptable (rapport lait/plasma
+      0,02-0,1 ; dose relative 0,0035 %), avec en plus une faible biodisponibilité
+      orale. **Édoxaban** : dose relative 3,85 %. **Apixaban** : profil le moins
+      favorable, avec un rapport lait/plasma de 2,61 et une dose relative de
+      12,8-18 %, au-delà du seuil de 10 %, et un risque de baisse des
+      concentrations maternelles. La même semaine, l'essai pharmacocinétique New
+      Horizons (même revue, 4 femmes) mesure un rapport lait/plasma de 0,2 pour
+      le rivaroxaban 20 mg et de 0,9 pour l'édoxaban 60 mg, avec des
+      concentrations simulées faibles chez le nourrisson allaité.
+    message_cle: >-
+      Si un anticoagulant oral est nécessaire pendant l'allaitement, le
+      rivaroxaban est celui qui passe le moins dans le lait ; l'apixaban, qui s'y
+      concentre, est à éviter ; les HBPM et les AVK restent les références
+      validées.
+    contexte:
+      - >-
+        Le post-partum est une période à haut risque de MTEV, et les injections
+        d'HBPM sont mal vécues par beaucoup de femmes. La question du relais par
+        un AOD chez une femme qui allaite se pose souvent en médecine interne,
+        notamment dans le SAPL ou après une thrombose pendant la grossesse.
+      - >-
+        Les données reposent sur quelques dizaines de femmes et sur des mesures de
+        concentration, pas sur des événements chez l'enfant. En France, les
+        résumés des caractéristiques des AOD les déconseillent pendant
+        l'allaitement : leur usage reste une décision partagée et documentée. Les
+        AOD restent par ailleurs à éviter dans le SAPL à haut risque.
+
+  - type: autre
+    titre: "Bactériémie chez l'immunodéprimé : 7 jours d'antibiotiques font aussi bien que 14 (sous-groupe de l'essai BALANCE)"
+    source: "Clinical Microbiology and Infection · analyse post hoc de sous-groupe d'un essai randomisé"
+    impact_factor: 10
+    url: "https://pubmed.ncbi.nlm.nih.gov/42264033/"
+    base_texte: abstract_seul
+    points_a_verifier:
+      - "neutropéniques et transplantés exclus de l'essai : résultats non applicables à ces patients"
+      - "analyse de sous-groupe post hoc, non prévue pour démontrer la non-infériorité"
+    resume: >-
+      L'essai randomisé BALANCE avait montré la non-infériorité de 7 jours
+      d'antibiotiques par rapport à 14 jours dans les bactériémies. Cette analyse
+      post hoc porte sur les 1 037 patients (28,7 %) considérés comme
+      immunodéprimés, les neutropéniques et transplantés ayant été exclus :
+      tumeurs solides (75,4 %), leucémies ou lymphomes (9,7 %), chimiothérapie
+      (15,4 %), corticothérapie (4,7 %), VIH (2,3 %). Durée médiane reçue :
+      8 jours contre 14 jours. Mortalité à 90 jours en intention de traiter :
+      **20,1 % sous 7 jours contre 23,7 % sous 14 jours** (différence −3,6 points ;
+      IC95 −8,6 à 1,4 ; p = 0,16). Résultats identiques chez les patients ayant
+      survécu au moins 7 jours.
+    message_cle: >-
+      Chez l'immunodéprimé non neutropénique et non transplanté, une bactériémie
+      traitée 7 jours n'est pas associée à plus de décès qu'un traitement de
+      14 jours : la règle des 7 jours semble pouvoir s'appliquer.
+    contexte:
+      - >-
+        L'immunodépression pousse souvent à prolonger les antibiotiques « par
+        sécurité ». Ces données plaident pour ne pas allonger systématiquement la
+        durée chez les patients sous chimiothérapie, corticothérapie ou
+        immunosuppresseurs, en dehors des situations à part (foyer non contrôlé,
+        endocardite, Staphylococcus aureus, neutropénie).
+      - >-
+        Les patients sous corticothérapie ou immunosuppresseurs pour une maladie
+        auto-immune sont peu nombreux dans cette analyse (moins de 5 %) : la
+        transposition à la médecine interne reste à confirmer.
+
+  - type: essai
+    titre: "Amylose AL en rechute : le bélantamab mafodotin donne une réponse hématologique chez un patient sur deux (essai EMN27)"
+    source: "Blood · essai de phase 2 (European Myeloma Network)"
+    impact_factor: 21
+    url: "https://pubmed.ncbi.nlm.nih.gov/43123893/"
+    base_texte: abstract_seul
+    points_a_verifier:
+      - "bélantamab mafodotin hors AMM dans l'amylose AL en France"
+      - "essai sans groupe contrôle"
+    resume: >-
+      Essai de phase 2 du European Myeloma Network (EMN27, NCT04617925) chez
+      35 patients atteints d'amylose AL en rechute ou réfractaire, dont 74,3 % déjà
+      traités par daratumumab. Le bélantamab mafodotin, anticorps anti-BCMA couplé
+      à une toxine, était administré à 2,5 mg/kg (réduit à 1,92 mg/kg en cas de
+      toxicité) toutes les 6 semaines, jusqu'à 8 cycles. Critère principal —
+      réponse complète, très bonne réponse partielle ou réponse sur la différence
+      des chaînes légères libres à 6 mois — atteint chez **31,0 % des patients**
+      évaluables (9/29). Réponse hématologique globale à 6 mois : **48,6 %**, et
+      46,2 % chez les patients déjà traités par daratumumab. Délai médian de
+      meilleure réponse : 1 mois. **Toxicité oculaire chez 97,1 % des patients**
+      (kératopathie 80 %, baisse d'acuité visuelle 88,6 %), sans arrêt de
+      traitement pour cette raison. Cinq décès, jugés non liés au traitement.
+      82,9 % des patients ont arrêté le traitement avant la fin des cycles.
+    message_cle: >-
+      Après échec du daratumumab, le bélantamab mafodotin obtient une réponse
+      hématologique rapide chez près d'un patient sur deux atteint d'amylose AL,
+      mais quasi tous ont une atteinte oculaire qui impose un suivi
+      ophtalmologique rapproché.
+    contexte:
+      - >-
+        Les options après rechute sous daratumumab sont limitées dans l'amylose AL,
+        où la fragilité cardiaque restreint l'usage des traitements du myélome.
+        Cibler BCMA, marqueur du plasmocyte, est une piste logique, que les
+        anticorps bispécifiques et les CAR-T explorent aussi.
+      - >-
+        La toxicité cornéenne, réversible mais quasi constante, impose un examen
+        ophtalmologique à chaque cycle. Ces patients relèvent des centres de
+        référence de l'amylose.
+
+  - type: autre
+    titre: "Maladie de Still : l'IL-18 discrimine bien la forme de l'adulte, les protéines S100 surtout celle de l'enfant"
+    source: "Arthritis & Rheumatology · étude diagnostique (cohortes européenne ImmunAID et allemande)"
+    impact_factor: 11
+    url: "https://pubmed.ncbi.nlm.nih.gov/43119729/"
+    base_texte: abstract_seul
+    points_a_verifier:
+      - "seuils et valeurs de sensibilité et spécificité non détaillés dans le résumé"
+      - "dosage de l'IL-18 peu disponible en routine en France"
+    resume: >-
+      Dosage, avec les mêmes techniques, des protéines S100A8/A9 et S100A12, de
+      l'IL-18 et de l'IL-18 libre chez 307 patients atteints de maladie
+      auto-inflammatoire systémique active, dont 78 enfants et 44 adultes atteints
+      de maladie de Still, et 49 témoins sains (cohorte européenne ImmunAID et
+      cohorte multicentrique allemande). Les protéines S100 et l'IL-18 sont plus
+      élevées dans la maladie de Still que dans les autres maladies
+      auto-inflammatoires ; les S100 sont corrélées à l'IL-6, à la ferritine et aux
+      leucocytes, et diminuent sous traitement. Les **S100 sont nettement plus
+      élevées chez l'enfant** que chez l'adulte, et l'IL-18 libre plus élevée chez
+      l'adulte. Les S100 distinguent bien la maladie de Still de l'enfant des
+      autres maladies auto-inflammatoires, mais moins bien chez l'adulte ;
+      **l'IL-18 garde de bonnes performances aux deux âges**.
+    message_cle: >-
+      Pour étayer un diagnostic de maladie de Still de l'adulte, l'IL-18 est le
+      biomarqueur le plus discriminant ; les protéines S100, recommandées par
+      l'EULAR/PReS, sont surtout performantes chez l'enfant.
+    contexte:
+      - >-
+        Le diagnostic de maladie de Still de l'adulte reste un diagnostic
+        d'élimination, long et difficile face aux infections, hémopathies et autres
+        maladies inflammatoires. Les recommandations EULAR/PReS ont mis en avant ces
+        biomarqueurs ; ce travail précise lequel utiliser selon l'âge.
+      - >-
+        La ferritine et sa fraction glycosylée restent les marqueurs accessibles en
+        routine ; l'IL-18, dosée dans certains laboratoires spécialisés, peut aider
+        dans les cas difficiles, en lien avec les centres de référence.
+
+  - type: autre
+    titre: "Takayasu : des corticoïdes à forte dose d'emblée ne réduisent pas les rechutes, le méthotrexate précoce aide à décroître"
+    source: "Rheumatology (Oxford) · cohorte rétrospective multicentrique"
+    impact_factor: 5
+    url: "https://pubmed.ncbi.nlm.nih.gov/43108476/"
+    base_texte: abstract_seul
+    points_a_verifier:
+      - "pays des centres non précisé dans le résumé"
+      - "étude observationnelle : les patients mis sous forte dose avaient une maladie plus inflammatoire"
+    resume: >-
+      Cohorte rétrospective multicentrique de 149 patients atteints de maladie de
+      Takayasu (87 % de femmes, suivi médian 74 mois), comparant un début à forte
+      dose (≥ 30 mg/j d'équivalent prednisolone, 107 patients) à une dose modérée
+      ou faible (< 30 mg/j, 42 patients). La forte dose était choisie plus souvent
+      en cas de fièvre (OR ajusté 4,58) ou d'atteinte carotidienne (OR 2,35). À
+      6 mois, moins de patients du groupe forte dose atteignent ≤ 7,5 mg/j (71 %
+      contre 88 %), d'où une dose cumulée plus élevée (6,5 g contre 5,0 g). Le
+      **méthotrexate associé d'emblée** prédit fortement une décroissance réussie
+      (OR ajusté 7,60 ; IC95 2,31-25,01). **Taux de rechute (59 % contre 49 %) et
+      dommages comparables** entre les deux groupes.
+    message_cle: >-
+      Dans le Takayasu, débuter les corticoïdes à forte dose n'évite pas les
+      rechutes mais alourdit la corticothérapie ; associer précocement le
+      méthotrexate facilite la décroissance.
+    contexte:
+      - >-
+        Les doses initiales de corticoïdes dans le Takayasu sont souvent calquées
+        sur l'artérite à cellules géantes, sans données dédiées. Cette étude
+        suggère qu'une dose plus modérée, associée tôt à un immunosuppresseur,
+        pourrait suffire chez beaucoup de patients.
+      - >-
+        Le biais d'indication est important : les patients les plus inflammatoires
+        recevaient la dose la plus forte. Le message sur le méthotrexate précoce
+        rejoint les recommandations, qui associent un traitement d'épargne
+        cortisonique dès le diagnostic. Voir aussi l'essai SELECT-TAK (numéro 29).
+
+aussi_parus:
+  - titre: "Amylose ATTR : les traitements ciblant la transthyrétine réduisent la mortalité d'un quart (méta-analyse de cinq essais)"
+    source: "International Journal of Cardiology · méta-analyse de 5 essais de phase 3"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43132320/"
+    resume: >-
+      Cinq essais (3 497 patients, 717 décès), stabilisateurs et silenceurs
+      confondus : mortalité réduite (HR 0,72 ; IC95 0,62-0,84), sans hétérogénéité,
+      avec une amélioration du NT-proBNP, du test de marche et de la qualité de vie.
+      Pas de différence de mortalité entre les deux classes. Complète la
+      méta-analyse des silenceurs présentée dans le numéro 30.
+
+  - titre: "Myopathies inflammatoires : le vaccin recombinant contre le zona efficace chez 83 % des patients, sans réveil de la maladie"
+    source: "Arthritis Care & Research · sous-analyse d'un essai randomisé contre placebo"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42294825/"
+    resume: >-
+      Chez 70 patients immunodéprimés atteints de myopathie inflammatoire, la
+      séroconversion atteint 83,3 % contre 99,3 % chez 280 témoins sains. Le
+      mycophénolate et une atteinte cutanée active sont associés à une moindre
+      réponse. Pas d'aggravation de l'activité de la maladie sous vaccin par
+      rapport au placebo.
+
+  - titre: "SAPL : les anticorps antiphospholipides « hors critères » spécifiques mais peu sensibles"
+    source: "Lupus · méta-analyse de précision diagnostique"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43109181/"
+    resume: >-
+      Trente études (7 532 participants) : sensibilité de 0,38 et spécificité de
+      0,94 pour distinguer un SAPL d'autres patients. Un résultat positif conforte
+      le diagnostic, un résultat négatif ne l'exclut pas : ces anticorps
+      (anti-phosphatidylsérine/prothrombine, anti-domaine I…) restent des
+      compléments.
+
+  - titre: "Néphrite lupique sous obinutuzumab : une faible activité précoce annonce un contrôle durable sans retraitement"
+    source: "Rheumatology (Oxford) · cohorte de deux centres britanniques"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43122933/"
+    resume: >-
+      Chez 29 patients, ceux qui atteignent rapidement une faible activité
+      (médiane 4,5 mois ; complément C3 mieux préservé au départ) n'ont eu besoin
+      ni de nouvelle perfusion ni d'autre traitement, contrairement à près de la
+      moitié des répondeurs tardifs. Argument pour un retraitement guidé par la
+      réponse plutôt que systématique tous les 6 mois, à évaluer prospectivement.
+
+  - titre: "Nipocalimab : pas d'altération des réponses vaccinales"
+    source: "Human Vaccines & Immunotherapeutics · analyses post hoc de trois essais randomisés"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42084498/"
+    resume: >-
+      Dans trois essais (myasthénie, polyarthrite rhumatoïde, syndrome de
+      Sjögren), le blocage du récepteur FcRn abaisse les anticorps vaccinaux
+      préexistants au même rythme que les IgG totales, mais la plupart restent au
+      niveau protecteur, et les réponses aux vaccins tétanique et anti-COVID sont
+      comparables au placebo.
+
+  - titre: "Déficit en antithrombine : le domaine touché par la mutation module le risque de thrombose"
+    source: "Blood Advances · étude génétique dans deux biobanques (UK Biobank, All of Us)"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43131431/"
+    resume: >-
+      Chez près de 780 000 participants, les variants perte de fonction de SERPINC1
+      multiplient le risque de MTEV par 37 à 71 ; les variants du domaine central
+      sont associés à la MTEV, contrairement à ceux du site de liaison à l'héparine,
+      malgré une activité plus basse. Le génotypage pourrait affiner
+      l'interprétation d'une activité antithrombine basse.
+
+  - titre: "Pollution aux particules fines et thrombose veineuse : un lien modeste à long terme"
+    source: "Journal of Thrombosis and Haemostasis · revue systématique et méta-analyse"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42762900/"
+    resume: >-
+      Vingt-trois études (plus de 1,4 million d'événements) : une exposition
+      prolongée aux particules fines est associée à un risque de MTEV augmenté de
+      8 % par 10 µg/m³ de PM2,5, sans lien avec l'exposition de court terme ni avec
+      les polluants gazeux. Données observationnelles.
