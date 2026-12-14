@@ -1,0 +1,256 @@
+# Numéro rédigé à partir des abstracts PubMed, sans relecture humaine.
+numero: 32
+semaine: "8 au 14 décembre 2026"
+date: 2026-12-14
+edito: >-
+  Numéro très hématologique, porté par Blood. Dans l'anémie hémolytique
+  auto-immune à anticorps chauds, le nipocalimab atteint son critère principal
+  en phase 2/3, mais avec un taux de réponse modeste. Le groupe international
+  de travail sur le PTI publie sa première révision depuis 17 ans des
+  définitions de la maladie et de la réponse au traitement, et un autre groupe
+  propose une classification unifiée des histiocytoses. Côté lupus, une cohorte
+  multicentrique plaide pour un immunosuppresseur d'emblée, en particulier le
+  mycophénolate, dans les anémies hémolytiques. Enfin, l'étavopivat, activateur
+  de la pyruvate kinase, franchit la phase 2 dans la drépanocytose.
+
+items:
+  - type: essai
+    titre: "Anémie hémolytique auto-immune à anticorps chauds : le nipocalimab atteint son critère principal, avec 24 % de réponses durables (essai ENERGY)"
+    source: "Blood · essai de phase 2/3 randomisé en double aveugle"
+    impact_factor: 21
+    url: "https://pubmed.ncbi.nlm.nih.gov/42664110/"
+    base_texte: abstract_seul
+    points_a_verifier:
+      - "molécule non autorisée dans cette indication en France"
+      - "tests statistiques unilatéraux : la dose de 15 mg/kg n'atteint pas le seuil prévu"
+    resume: >-
+      Essai de phase 2/3 randomisé en double aveugle sur 24 semaines (ENERGY,
+      NCT04119050) chez 115 patients atteints d'anémie hémolytique auto-immune à
+      anticorps chauds, répartis entre nipocalimab 30 mg/kg IV toutes les
+      4 semaines (38), 15 mg/kg IV toutes les 2 semaines (38) et placebo (39). Le
+      nipocalimab bloque le récepteur Fc néonatal (FcRn) et abaisse les IgG
+      circulantes, dont les auto-anticorps. Critère principal — réponse
+      hémoglobinique durable (hémoglobine ≥ 10 g/dL et hausse ≥ 2 g/dL sur trois
+      visites consécutives à partir de la semaine 16, sans traitement de
+      secours) — atteint à 30 mg/kg toutes les 4 semaines : **23,7 % contre 7,7 %
+      sous placebo** (p unilatéral = 0,015) ; non atteint à 15 mg/kg toutes les
+      2 semaines (21,1 % ; p = 0,044, non significatif au seuil prévu). Fatigue
+      améliorée de 3,4 points (FACIT-F) sous 30 mg/kg contre 0,6 sous placebo ;
+      baisse moyenne de la dose de prednisone de 15,1 % contre 3,9 %. Tolérance
+      conforme au profil connu de la molécule.
+    message_cle: >-
+      Le blocage du FcRn fonctionne dans l'anémie hémolytique auto-immune chaude,
+      mais seul un patient sur quatre obtient une réponse durable : une option
+      d'appoint plutôt qu'un traitement de fond à elle seule.
+    contexte:
+      - >-
+        Après les corticoïdes et le rituximab, les options de l'anémie hémolytique
+        auto-immune chaude sont limitées et souvent hors AMM. Bloquer le FcRn
+        accélère l'élimination des IgG pathogènes ; cette classe est déjà
+        autorisée dans la myasthénie.
+      - >-
+        L'effet reste modeste, avec une baisse limitée des corticoïdes. La place
+        de ces molécules sera probablement celle d'un pont, en association, chez
+        les patients réfractaires. Les autres pistes en cours (fostamatinib,
+        inhibiteurs de BTK, inhibiteurs du complément) sont à suivre.
+
+  - type: reco
+    titre: "PTI : le groupe international révise pour la première fois en 17 ans les définitions de la maladie et de la réponse"
+    source: "Blood · rapport de consensus du groupe de travail international (ERCI-IWG 2026)"
+    impact_factor: 21
+    url: "https://pubmed.ncbi.nlm.nih.gov/43159315/"
+    base_texte: abstract_seul
+    points_a_verifier:
+      - "définitions chiffrées (seuils plaquettaires, durées) non détaillées dans le résumé : à consulter dans le texte intégral"
+    resume: >-
+      Dix-sept ans après le premier rapport de l'International Working Group sur
+      la terminologie du purpura thrombopénique immunologique (PTI), un groupe
+      élargi réuni sous l'égide du consortium européen de recherche sur le PTI
+      (ERCI), avec des représentants de patients et la consultation des agences
+      réglementaires, publie une mise à jour complète. Le rapport révise la
+      distinction entre PTI primaire et secondaire, les phases de la maladie, les
+      objectifs du traitement et l'évaluation de la réponse. Il introduit de
+      nouvelles définitions : **durabilité de la réponse, perte de réponse,
+      exacerbation, rémission, réfractarité au traitement**, ainsi que des
+      critères de classification des saignements et des résultats rapportés par
+      les patients. Objectif : une adoption large par les essais, les études
+      observationnelles, les cliniciens et les agences, et l'harmonisation des
+      futures recommandations.
+    message_cle: >-
+      Les définitions de référence du PTI changent : rémission, réfractarité,
+      perte de réponse et saignement ont désormais des définitions communes, qui
+      serviront de langage aux essais, aux recommandations et à la pratique.
+    contexte:
+      - >-
+        Le rapport de 2009 avait fixé les notions de PTI nouvellement diagnostiqué,
+        persistant et chronique, et les critères de réponse utilisés depuis dans
+        tous les essais. L'arrivée de nombreuses molécules (agonistes du récepteur
+        de la TPO, inhibiteurs de BTK, de SYK, du FcRn) imposait une mise à jour.
+      - >-
+        À lire avec les recommandations ASH 2026 présentées dans le numéro 26. Les
+        définitions précises sont à consulter dans le texte intégral avant de les
+        appliquer en pratique ou dans un dossier.
+
+  - type: autre
+    titre: "Anémie hémolytique du lupus : un immunosuppresseur d'emblée améliore la réponse, le mycophénolate réduit les rechutes"
+    source: "Rheumatology (Oxford) · cohorte rétrospective multicentrique"
+    impact_factor: 5
+    url: "https://pubmed.ncbi.nlm.nih.gov/43168460/"
+    base_texte: abstract_seul
+    points_a_verifier:
+      - "pays des centres non précisé dans le résumé"
+      - "étude observationnelle : choix du traitement non tiré au sort"
+    resume: >-
+      Cohorte rétrospective multicentrique de 184 adultes lupiques (critères
+      EULAR/ACR 2019) avec anémie hémolytique auto-immune cliniquement
+      significative (hémoglobine < 10 g/dL à deux reprises). Réponse soutenue au
+      traitement de première ligne à 3-6 mois chez 89,1 % des patients, **plus
+      fréquente avec un immunosuppresseur associé aux corticoïdes (92,2 % contre
+      73,3 % ; p = 0,006)**. Dans l'analyse à partir du 6e mois (170 patients), le
+      **mycophénolate est associé à un risque de rechute nettement plus faible**
+      qu'en l'absence d'immunosuppresseur (HR ajusté 0,19 ; IC95 0,08-0,43). Aucune
+      rechute chez les patients sous rituximab à 6 mois, ce qui empêche la
+      comparaison. Survie sans rechute à 36 mois : 59,4 % sans immunosuppresseur,
+      87,4 % sous azathioprine et 93,4 % sous mycophénolate.
+    message_cle: >-
+      Dans l'anémie hémolytique du lupus, associer d'emblée un immunosuppresseur
+      aux corticoïdes améliore la réponse, et le mycophénolate est associé à
+      beaucoup moins de rechutes à 3 ans que les corticoïdes seuls.
+    contexte:
+      - >-
+        L'anémie hémolytique auto-immune est une manifestation hématologique
+        sévère du lupus, souvent traitée par corticoïdes seuls en première
+        intention. Ces données vont dans le sens des recommandations EULAR, qui
+        proposent un immunosuppresseur d'épargne cortisonique dans les atteintes
+        hématologiques significatives.
+      - >-
+        Le mycophénolate présente l'avantage de traiter aussi d'autres atteintes
+        lupiques, notamment rénales. Le rituximab, sans rechute observée, mérite
+        une évaluation prospective. À rapprocher de l'essai du nipocalimab
+        présenté ci-dessus, dans l'anémie hémolytique primitive.
+
+  - type: reco
+    titre: "Histiocytoses : vers une classification unifiée des néoplasies histiocytaires"
+    source: "Blood · recommandations du Classification Advancement Meeting (groupe international)"
+    impact_factor: 21
+    url: "https://pubmed.ncbi.nlm.nih.gov/43170791/"
+    base_texte: abstract_seul
+    points_a_verifier:
+      - "composition du groupe et sociétés savantes impliquées non précisées dans le résumé"
+    resume: >-
+      Un groupe international propose une classification unifiée des néoplasies
+      histiocytaires et des tumeurs mésenchymateuses des tissus lymphoïdes,
+      fondée sur l'ontogenèse des cellules et l'activation oncogénique de la voie
+      MAPK, pour remplacer trois systèmes de classification concurrents. Les
+      altérations oncogéniques distinguent désormais les **néoplasies
+      histiocytaires** des proliférations réactionnelles ou hémophagocytaires.
+      L'histiocytose langerhansienne est la plus fréquente ; le diagnostic de
+      maladie d'Erdheim-Chester repose surtout sur l'imagerie, celui des autres
+      néoplasies sur l'histologie. Les sarcomes histiocytaire, langerhansien et à
+      cellules dendritiques interdigitées sont regroupés sous le terme de
+      « néoplasies histiocytaires malignes ». Une association à une autre
+      hémopathie est fréquente chez l'adulte, notamment dans l'histiocytose à
+      cellules dendritiques indéterminées et les formes malignes ; des formes
+      mixtes et des associations à des maladies héréditaires sont décrites. Les
+      xanthogranulomes peuvent être sous-classés selon leur clinique ou leur
+      biologie moléculaire.
+    message_cle: >-
+      Les histiocytoses deviennent des néoplasies définies par leur biologie
+      moléculaire (voie MAPK), et chez l'adulte, il faut systématiquement
+      rechercher une hémopathie associée.
+    contexte:
+      - >-
+        La France dispose d'un centre de référence très actif pour les
+        histiocytoses, et ces maladies sont souvent prises en charge en médecine
+        interne. Une classification unique facilitera le diagnostic, la
+        recherche et l'accès aux thérapies ciblées anti-BRAF et anti-MEK.
+      - >-
+        Le message sur l'hémopathie associée rejoint la grande cohorte
+        internationale de maladie d'Erdheim-Chester présentée dans le numéro 24,
+        où plus d'un tiers des patients avaient une hématopoïèse clonale.
+
+  - type: essai
+    titre: "Drépanocytose : l'étavopivat améliore l'hémoglobine et semble réduire les crises vaso-occlusives en phase 2 (essai HIBISCUS)"
+    source: "The Lancet Haematology · phase 2 d'un essai randomisé en double aveugle de phase 2/3"
+    impact_factor: 15
+    url: "https://pubmed.ncbi.nlm.nih.gov/43172227/"
+    base_texte: abstract_seul
+    points_a_verifier:
+      - "60 patients seulement ; différences non significatives à 24 semaines et intervalles de confiance larges sur les crises"
+      - "molécule expérimentale ; essai financé par le laboratoire"
+    resume: >-
+      Phase 2 de l'essai randomisé en double aveugle HIBISCUS (NCT04624659), dans
+      30 hôpitaux de huit pays dont la France, chez 60 adolescents et adultes
+      drépanocytaires (tous génotypes, hémoglobine 5,5 à 10,5 g/dL, 2 à 10 crises
+      vaso-occlusives dans l'année), répartis entre étavopivat 200 mg, 400 mg ou
+      placebo une fois par jour pendant 52 semaines. L'étavopivat active la
+      pyruvate kinase érythrocytaire. Réponse hémoglobinique (hausse > 1 g/dL) à
+      la semaine 12 : **52 % sous 200 mg, 45 % sous 400 mg contre 5 % sous
+      placebo** ; dose de 400 mg retenue pour la phase 3. À 24 semaines : 38 %,
+      25 % et 11 % (différences non significatives). Taux annualisé de crises
+      vaso-occlusives sur 52 semaines : **1,07 et 1,06 contre 1,97 sous
+      placebo**, avec des intervalles de confiance qui se chevauchent. Pas
+      d'événement de grade 4 ou 5.
+    message_cle: >-
+      L'étavopivat augmente l'hémoglobine chez environ un drépanocytaire sur deux
+      à 12 semaines et semble diviser par deux les crises vaso-occlusives, sur un
+      petit effectif : des résultats à confirmer en phase 3.
+    contexte:
+      - >-
+        Les options de fond de la drépanocytose de l'adulte restent limitées
+        (hydroxyurée, programmes transfusionnels, greffe). Activer la pyruvate
+        kinase vise à réduire la falciformation en modifiant le métabolisme du
+        globule rouge ; d'autres molécules de la classe (mitapivat) sont aussi en
+        évaluation.
+      - >-
+        L'effet sur l'hémoglobine s'atténue entre 12 et 24 semaines, et les
+        réductions de crises ne sont pas significatives sur cet effectif. La phase 3
+        dira si le bénéfice clinique se confirme.
+
+aussi_parus:
+  - titre: "Lupus : une vitamine D basse associée à plus de thromboses veineuses"
+    source: "Seminars in Arthritis and Rheumatism · cohorte lupique de Hopkins"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43166192/"
+    resume: >-
+      Chez plus de 2 000 patients, une 25(OH)-vitamine D < 20 ng/mL à l'entrée dans
+      la cohorte est associée à 58 % de MTEV en plus (HR ajusté 1,58 ; IC95
+      1,16-2,16), et un taux de 40-49 ng/mL à un risque plus faible. Association
+      observationnelle : la supplémentation n'a pas été testée.
+
+  - titre: "Néphrite lupique : l'obinutuzumab favorise la réparation tubulaire, au-delà de la réponse rénale"
+    source: "Kidney International · analyse post hoc de l'essai REGENCY"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43172406/"
+    resume: >-
+      Chez 263 patients, le facteur de croissance épidermique urinaire, marqueur de
+      santé tubulaire, augmente de 101,7 % sous obinutuzumab contre 28,4 % sous
+      placebo à 76 semaines, y compris chez les patients sans réponse rénale
+      complète. Un bénéfice possible non capté par les critères habituels.
+
+  - titre: "Vaccin VRS bivalent : bien toléré et immunogène chez les patients atteints de maladie rénale"
+    source: "Journal of the American Society of Nephrology · analyse de sous-groupe de deux essais de phase 3"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43171142/"
+    resume: >-
+      Chez 736 participants avec maladie rénale chronique, dont des dialysés, le
+      vaccin multiplie environ par 11 les anticorps neutralisants contre le VRS-A
+      et le VRS-B par rapport au placebo. Événements indésirables graves plus
+      fréquents dans le groupe insuffisant rénal, reflet probable de la
+      population.
+
+  - titre: "Pollution atmosphérique et risque de lupus"
+    source: "Arthritis Care & Research · cohorte nationale américaine (8,1 millions d'adultes)"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43170562/"
+    resume: >-
+      Sur 20 688 nouveaux cas de lupus, une moins bonne qualité de l'air (indice
+      AQI) est associée à un risque légèrement accru de lupus (HR 1,105 pour
+      l'indice médian), dans toutes les tranches d'âge et chez les deux sexes.
+      Données de remboursement, association modeste.
+
+  - titre: "Amylose ATTR : pas de carence en vitamine A cliniquement visible sous vutrisiran ou patisiran"
+    source: "Amyloid · analyse poolée de cinq essais de phase 3 et des données de pharmacovigilance"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43147156/"
+    resume: >-
+      Chez 1 322 patients traités, les événements potentiellement liés à une
+      baisse de la vitamine A (troubles visuels notamment) sont aussi rares que sous
+      placebo, sans cas confirmé de carence en pharmacovigilance. Analyse du
+      laboratoire ; la supplémentation en vitamine A recommandée sous ces
+      traitements reste de mise.
